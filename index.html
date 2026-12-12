@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas Vieira · Publicidade, Branding & Direção Criativa</title>
+<meta name="description" content="Publicitário em Umuarama, PR. Branding, direção de arte, campanhas 360° e produção audiovisual para marcas que querem ser lembradas e desejadas.">
+<meta name="theme-color" content="#08080B">
+<script>try{if(localStorage.getItem("lv-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="nojs">
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+<div class="progress" id="pgBar" aria-hidden="true"></div>
+
+<div data-i18n="t0" class="ribbon">Protótipo de proposta preparado por Levy · este não é o site oficial de Lucas Vieira. Imagens, vídeo e depoimentos são espaços para o material real.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a data-i18n="t1" class="brand" href="#top" aria-label="Lucas Vieira, início">
+      <span class="mono">LV</span>
+      <span><b>Lucas Vieira</b><small>Publicidade &amp; Direção Criativa</small></span>
+    </a>
+    <ul>
+      <li><a data-i18n="t2" href="#projetos">Projetos</a></li>
+      <li><a data-i18n="t3" href="#metodo">Método</a></li>
+      <li><a data-i18n="t4" href="#antes-depois">Antes &amp; Depois</a></li>
+      <li><a data-i18n="t5" href="#sobre">Sobre</a></li>
+      <li><a data-i18n="t6" href="#contato">Contato</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="seg" id="langToggle" type="button" aria-label="Mudar idioma"><span data-l="pt" class="on">PT</span><span data-l="en">EN</span></button>
+      <button class="seg" id="themeToggle" type="button" aria-pressed="false" aria-label="Mudar tema"><span data-mode="dark" class="on" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span data-mode="light" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+      <a class="btn a" href="#briefing" data-i18n="t8">Iniciar projeto</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div data-i18n="t9" class="status"><i></i> Disponível para novos projetos</div>
+      <div data-i18n="t10" class="kicker">Publicidade · Branding · Direção criativa</div>
+      <h1 data-i18n="t11">Publicidade que cria desejo e <em>marcas memoráveis.</em></h1>
+      <p data-i18n="t12" class="lead">Publicitário em Umuarama, PR. Uno posicionamento, acabamento visual e narrativa audiovisual para marcas que querem ser lembradas e escolhidas.</p>
+      <div class="btns">
+        <a data-i18n="t13" class="btn a" href="#projetos">Ver projetos <span aria-hidden="true">→</span></a>
+        <a data-i18n="t14" class="btn o" href="#briefing">Montar meu briefing</a>
+      </div>
+    </div>
+    <button class="reel" id="reel" aria-label="Assistir ao showreel">
+      <svg class="bg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B1B24"/><stop offset=".55" stop-color="#0E0E13"/><stop offset="1" stop-color="#13131A"/></linearGradient>
+          <radialGradient id="rs" cx=".72" cy=".28" r=".6"><stop offset="0" stop-color="#D4AF37" stop-opacity=".85"/><stop offset="1" stop-color="#D4AF37" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="400" height="500" fill="url(#rg)"/><rect width="400" height="500" fill="url(#rs)"/>
+        <g fill="none" stroke="#EDEBE6" stroke-opacity=".16"><circle cx="290" cy="140" r="70"/><circle cx="290" cy="140" r="110"/><circle cx="290" cy="140" r="150"/><circle cx="290" cy="140" r="190"/></g>
+        <g fill="#EDEBE6" fill-opacity=".08"><rect x="30" y="330" width="120" height="3"/><rect x="30" y="344" width="80" height="3"/></g>
+      </svg>
+      <span class="tag">Showreel</span>
+      <span class="play" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 30 30"><path d="M10 6l15 9-15 9z" fill="#08080B"/></svg></span>
+      <span class="cap" data-i18n="x8"><span><b>Lucas Vieira</b>Direção criativa</span><span>Assistir ao reel</span></span>
+    </button>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="track" id="mq"></div></div>
+
+<!-- COUNTERS -->
+<section class="counters">
+  <div class="wrap cgrid">
+    <div data-i18n="t16" class="c rv"><b data-count="7" data-suffix="+">7+</b><span>anos de mercado</span></div>
+    <div data-i18n="t17" class="c rv"><b data-count="8">8</b><span>cases em destaque</span></div>
+    <div data-i18n="t18" class="c ph rv"><b>XX+</b><span>marcas atendidas · dado real entra aqui</span></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="s ivory" id="servicos">
+  <div class="wrap">
+    <div data-i18n="t19" class="eyebrow">Especialidades</div>
+    <h2 data-i18n="t20" class="t rv">Do conceito à <em>entrega</em>, tudo sob a mesma direção.</h2>
+    <p data-i18n="t21" class="sub rv">Uma só cabeça criativa cuidando da estratégia, do visual e da narrativa. A marca fica coerente em todos os pontos de contato.</p>
+    <div class="svc rv">
+      <div class="row"><span class="n">01</span><h3 data-i18n="t22">Branding &amp; identidade</h3><p data-i18n="t23">Posicionamento, nome, logotipo e sistema visual que fazem a marca ser reconhecida.</p><span class="ar">→</span></div>
+      <div class="row"><span class="n">02</span><h3 data-i18n="t24">Direção de arte</h3><p data-i18n="t25">Linguagem visual consistente em peças, campanhas e materiais institucionais.</p><span class="ar">→</span></div>
+      <div class="row"><span class="n">03</span><h3 data-i18n="t26">Campanhas 360°</h3><p data-i18n="t27">Conceito criativo que se desdobra em mídia, ponto de venda, digital e audiovisual.</p><span class="ar">→</span></div>
+      <div class="row"><span class="n">04</span><h3 data-i18n="t28">Produção audiovisual</h3><p data-i18n="t29">Roteiro, direção e pós-produção de filmes institucionais e publicitários.</p><span class="ar">→</span></div>
+      <div class="row"><span class="n">05</span><h3 data-i18n="t30">Motion design</h3><p data-i18n="t31">Animação 2D e 3D para dar movimento à marca e explicar ideias com clareza.</p><span class="ar">→</span></div>
+      <div class="row"><span class="n">06</span><h3 data-i18n="t32">Copywriting estratégico</h3><p data-i18n="t33">Textos que sustentam o conceito, convencem e soam como a marca.</p><span class="ar">→</span></div>
+      <div class="row"><span class="n">07</span><h3 data-i18n="t34">Design de embalagens</h3><p data-i18n="t35">Embalagens que se destacam na prateleira e contam a história do produto.</p><span class="ar">→</span></div>
+      <div class="row"><span class="n">08</span><h3 data-i18n="t36">Social media</h3><p data-i18n="t37">Linha editorial e direção de arte para redes com presença e identidade.</p><span class="ar">→</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="s" id="projetos">
+  <div class="wrap">
+    <div data-i18n="t38" class="eyebrow">Portfólio</div>
+    <h2 data-i18n="t39" class="t rv">Cases de <em>sucesso</em>.</h2>
+    <p data-i18n="t40" class="sub rv">Oito trabalhos de branding, campanha, audiovisual e redes sociais. Toque em um case para ver os detalhes.</p>
+    <div class="filters" id="filters" role="tablist" aria-label="Filtrar projetos"></div>
+    <div class="grid" id="grid"></div>
+    <p data-i18n="t41" class="note">Capas ilustrativas feitas para este protótipo. As imagens e os vídeos reais de cada case entram no lugar delas.</p>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="s ivory" id="metodo">
+  <div class="wrap">
+    <div data-i18n="t42" class="eyebrow">Método</div>
+    <h2 data-i18n="t43" class="t rv">Um processo claro, <em>do briefing ao resultado.</em></h2>
+    <p data-i18n="t44" class="sub rv">Você sabe em que etapa o projeto está e o que vem a seguir, sem surpresas.</p>
+    <div class="steps rv">
+      <div class="step"><div class="num">01</div><h3 data-i18n="t45">Imersão</h3><p data-i18n="t46">Entendo o negócio, o público e a concorrência antes de desenhar qualquer coisa.</p></div>
+      <div class="step"><div class="num">02</div><h3 data-i18n="t47">Estratégia</h3><p data-i18n="t48">Defino o posicionamento e o conceito que vai guiar todas as decisões criativas.</p></div>
+      <div class="step"><div class="num">03</div><h3 data-i18n="t49">Criação</h3><p data-i18n="t50">Desenvolvo a identidade, as peças e os filmes, com validações em cada fase.</p></div>
+      <div class="step"><div class="num">04</div><h3 data-i18n="t51">Entrega e evolução</h3><p data-i18n="t52">Entrego os arquivos e o guia de uso, e acompanho a marca depois do lançamento.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="s" id="antes-depois">
+  <div class="wrap">
+    <div data-i18n="t53" class="eyebrow">Antes &amp; Depois</div>
+    <h2 data-i18n="t54" class="t rv">O que muda quando a marca é <em>bem direcionada.</em></h2>
+    <p data-i18n="t55" class="sub rv">Arraste para comparar. Exemplo ilustrativo: aqui entram os antes e depois reais dos trabalhos.</p>
+    <div class="ba rv" id="ba" style="--p:50%">
+      <span class="lab l" data-i18n="x6">Antes</span><span class="lab r" data-i18n="x7">Depois</span>
+      <div class="layer after" aria-hidden="true">
+        <svg viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice">
+          <rect width="960" height="540" fill="#13131A"/>
+          <circle cx="740" cy="120" r="260" fill="#D4AF37" opacity=".14"/>
+          <g transform="translate(480 280)">
+            <path d="M-120 -170 h240 l22 40 v300 q0 24 -24 24 h-236 q-24 0 -24 -24 v-300z" fill="#1B1B24" stroke="#EDEBE6" stroke-opacity=".18"/>
+            <rect x="-142" y="-136" width="284" height="14" fill="#EDEBE6" fill-opacity=".08"/>
+            <g transform="translate(0 -40) rotate(-25)"><ellipse rx="50" ry="34" fill="#D8A56A"/><path d="M-46 0 C-22 -14 22 14 46 0" stroke="#1B1B24" stroke-width="5" fill="none"/></g>
+            <text x="0" y="46" text-anchor="middle" font-family="Instrument Serif,Georgia,serif" font-size="44" fill="#EDEBE6" data-i18n="x9">Café Exemplo</text>
+            <rect x="-30" y="62" width="60" height="3" fill="#D4AF37"/>
+            <text x="0" y="96" text-anchor="middle" font-family="Inter,Arial" font-size="12" letter-spacing="4" fill="#9E9A93" data-i18n="x10">TORRA ARTESANAL</text>
+            <text x="0" y="150" text-anchor="middle" font-family="Inter,Arial" font-size="11" fill="#8F8B82">250 g</text>
+          </g>
+        </svg>
+      </div>
+      <div class="layer before" aria-hidden="true">
+        <svg viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice">
+          <rect width="960" height="540" fill="#C9C4BA"/>
+          <g transform="translate(480 280)">
+            <path d="M-120 -170 h240 l22 40 v300 q0 24 -24 24 h-236 q-24 0 -24 -24 v-300z" fill="#E7E1D4" stroke="#8D877B"/>
+            <rect x="-142" y="-136" width="284" height="14" fill="#B8B1A3"/>
+            <rect x="-100" y="-96" width="200" height="38" fill="#C0392B"/>
+            <text x="0" y="-70" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff" data-i18n="x11">CAFÉ EXEMPLO</text>
+            <text x="0" y="-20" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#555" data-i18n="x12">O melhor café da região!!!</text>
+            <circle cx="0" cy="50" r="38" fill="#8A5A2B"/><circle cx="0" cy="50" r="24" fill="#B27A3F"/>
+            <text x="0" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#444" data-i18n="x13">Tradicional · Forte · 250g</text>
+            <text x="0" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#777" data-i18n="x14">Qualidade e sabor desde sempre</text>
+          </g>
+        </svg>
+      </div>
+      <div class="bar"><i aria-hidden="true">⇆</i></div>
+      <input type="range" min="0" max="100" value="50" id="baR" aria-label="Comparar antes e depois">
+      <span class="fx"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="s ivory" id="sobre">
+  <div class="wrap about">
+    <div data-i18n="t59" class="portrait rv"><span class="big" aria-hidden="true">LV</span><small>foto profissional do Lucas entra aqui</small></div>
+    <div>
+      <div data-i18n="t60" class="eyebrow">Sobre</div>
+      <p data-i18n="t61" class="bio rv">Publicitário formado em Umuarama, PR, com mais de sete anos de mercado. Crio <em>marcas que as pessoas lembram, desejam e escolhem</em>, do posicionamento ao filme.</p>
+      <div class="tl rv">
+        <div><h3 data-i18n="t62">Experiência</h3><ul>
+          <li data-i18n="t63"><b>Freelancer e consultor</b><span>2023 · hoje</span></li>
+          <li data-i18n="t64"><b>Publicitário pleno</b><span>Agência do Noroeste do Paraná · 2020 a 2023</span></li></ul></div>
+        <div><h3 data-i18n="t65">Formação</h3><ul>
+          <li data-i18n="t66"><b>Publicidade e criação</b><span>2016 a 2020</span></li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="s">
+  <div class="wrap">
+    <div data-i18n="t67" class="eyebrow">Depoimentos</div>
+    <h2 data-i18n="t68" class="t rv">Quem trabalhou junto, <em>recomenda.</em></h2>
+    <p data-i18n="t69" class="sub rv">Os depoimentos reais dos clientes, com autorização, entram aqui.</p>
+    <div class="tgrid rv">
+      <div class="tc"><div class="q">“</div><div class="sk" style="width:100%"></div><div class="sk" style="width:92%"></div><div class="sk" style="width:64%"></div><small data-i18n="t70">Nome · empresa · depoimento real</small></div>
+      <div class="tc"><div class="q">“</div><div class="sk" style="width:100%"></div><div class="sk" style="width:86%"></div><div class="sk" style="width:72%"></div><small data-i18n="t71">Nome · empresa · depoimento real</small></div>
+      <div class="tc"><div class="q">“</div><div class="sk" style="width:96%"></div><div class="sk" style="width:94%"></div><div class="sk" style="width:58%"></div><small data-i18n="t72">Nome · empresa · depoimento real</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- BRIEFING -->
+<section class="s ivory" id="briefing">
+  <div class="wrap bf">
+    <div class="side">
+      <div data-i18n="t73" class="eyebrow">Briefing guiado</div>
+      <h2 data-i18n="t74" class="t rv">Conte seu projeto em <em>três passos.</em></h2>
+      <p data-i18n="t75">Responda em poucos minutos e receba uma sugestão de por onde começar. O resumo vai pronto para o Lucas, e você não precisa explicar tudo de novo.</p>
+      <ul>
+        <li data-i18n="t76">Leva cerca de dois minutos</li>
+        <li data-i18n="t77">Você vê o resumo antes de enviar</li>
+        <li data-i18n="t78">Sem compromisso e sem cadastro</li>
+      </ul>
+    </div>
+
+    <div class="panel" id="panel">
+      <div class="prog" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+
+      <div id="s1">
+        <div data-i18n="t79" class="stlab">Passo 1 de 3</div>
+        <h3 data-i18n="t80">O que você precisa?</h3>
+        <div class="opts" id="needs" role="group" aria-label="Escolha os serviços"></div>
+        <div data-i18n="t81" class="err" id="e1">Escolha pelo menos uma opção.</div>
+        <div class="nx"><span></span><button data-i18n="t82" class="btn a" type="button" data-next="1">Continuar →</button></div>
+      </div>
+
+      <div id="s2" hidden>
+        <div data-i18n="t83" class="stlab">Passo 2 de 3</div>
+        <h3 data-i18n="t84">Momento e prazo</h3>
+        <div data-i18n="t85" class="glab">Em que momento está a marca?</div>
+        <div class="opts" id="moms" role="group"></div>
+        <div data-i18n="t86" class="glab">Qual o prazo desejado?</div>
+        <div class="opts" id="prazos" role="group"></div>
+        <div data-i18n="t87" class="glab">Faixa de investimento (opcional)</div>
+        <div class="opts" id="invs" role="group"></div>
+        <div data-i18n="t88" class="err" id="e2">Escolha o momento da marca e o prazo.</div>
+        <div class="nx"><button data-i18n="t89" class="btn o" type="button" data-back="2">← Voltar</button><button data-i18n="t90" class="btn a" type="button" data-next="2">Continuar →</button></div>
+      </div>
+
+      <div id="s3" hidden>
+        <div data-i18n="t91" class="stlab">Passo 3 de 3</div>
+        <h3 data-i18n="t92">Como falamos com você?</h3>
+        <div class="two">
+          <div class="fld"><label for="fNome" data-i18n="x1">Seu nome</label><input id="fNome" type="text" autocomplete="name" placeholder="Nome e sobrenome"></div>
+          <div class="fld"><label for="fEmp" data-i18n="x2">Empresa ou marca</label><input id="fEmp" type="text" autocomplete="organization" placeholder="Nome da marca"></div>
+        </div>
+        <div class="two">
+          <div class="fld"><label for="fZap" data-i18n="x3">WhatsApp ou e-mail</label><input id="fZap" type="text" autocomplete="tel" placeholder="(44) 90000-0000"></div>
+          <div class="fld"><label for="fLink" data-i18n="x4">Site ou Instagram da marca</label><input id="fLink" type="text" placeholder="@suamarca"></div>
+        </div>
+        <div class="fld"><label for="fMsg" data-i18n="x5">Algo importante sobre o projeto? (opcional)</label><textarea id="fMsg" placeholder="Referências, metas, o que não pode faltar…"></textarea></div>
+        <div class="err" id="e3"></div>
+        <div class="nx"><button data-i18n="t93" class="btn o" type="button" data-back="3">← Voltar</button><button data-i18n="t94" class="btn a" type="button" id="finish">Ver meu briefing</button></div>
+      </div>
+
+      <div class="result" id="res" aria-live="polite">
+        <div data-i18n="t95" class="stlab">Pronto</div>
+        <h3 data-i18n="t96">Seu briefing</h3>
+        <div class="rec"><b id="recT"></b><p id="recP"></p><div data-i18n="t97" class="fine">Sugestão inicial. Escopo e prazo são definidos em conversa com o Lucas.</div></div>
+        <div class="sum"><dl id="sumDl"></dl></div>
+        <div class="acts">
+          <button class="btn a" type="button" id="send"></button>
+          <button data-i18n="t98" class="btn o" type="button" id="copy">Copiar resumo</button>
+          <button data-i18n="t99" class="btn o" type="button" id="redo">Refazer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="s" id="contato">
+  <div class="wrap ct">
+    <div>
+      <div data-i18n="t100" class="eyebrow">Contato</div>
+      <h2 data-i18n="t101" class="rv">Vamos criar algo <em>memorável?</em></h2>
+      <ul class="info">
+        <li><span data-i18n="t102">E-mail</span><a href="mailto:contato@lucasvieira.com.br">contato@lucasvieira.com.br</a></li>
+        <li><span data-i18n="t104">Instagram</span><a href="https://instagram.com/lxcasvieira" target="_blank" rel="noopener">@lxcasvieira</a></li>
+        <li data-i18n="t106"><span>Cidade</span>Umuarama · Paraná</li>
+        <li data-i18n="t107"><span>Atendimento</span>Segunda a sexta, das 8h às 18h</li>
+      </ul>
+    </div>
+    <div class="box rv">
+      <h3 data-i18n="t108">Prefere começar pelo briefing?</h3>
+      <p data-i18n="t109">Em dois minutos você organiza o projeto e já sabe por onde começar.</p>
+      <a data-i18n="t110" class="btn a" href="#briefing">Montar meu briefing</a>
+      <a data-i18n="t111" class="btn o" href="mailto:contato@lucasvieira.com.br">Escrever por e-mail</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div data-i18n="t112" class="wrap"><span>© Lucas Vieira · Publicidade, Branding &amp; Direção Criativa</span><span>Protótipo de proposta · não é o site oficial</span></div></footer>
+
+<!-- case expandido -->
+<div class="xp" id="xp" role="dialog" aria-modal="true" aria-labelledby="xpT" aria-hidden="true">
+  <div class="xp-bg"></div>
+  <div class="xp-sheet" id="xpSheet">
+    <div class="xp-cv" id="xpCv"></div>
+    <div class="xp-body" id="xpBody"></div>
+  </div>
+  <button class="xp-x" id="xpX" type="button" aria-label="Fechar">×</button>
+</div>
+
+<!-- modal -->
+<div class="md" id="md" role="dialog" aria-modal="true" aria-labelledby="mdT">
+  <div class="in" id="mdIn"></div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
