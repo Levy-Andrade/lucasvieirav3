@@ -1,8 +1,8 @@
 /* ================= Idiomas (PT / EN) e tema ================= */
 (function(){
-  var EN_STATIC = {"t0": "Proposal prototype prepared by Levy · this is not Lucas Vieira's official website. Images, video and testimonials are placeholders for the real material.", "t1": "<span class=\"mono\">LV</span><span><b>Lucas Vieira</b><small>Advertising &amp; Creative Direction</small></span>", "t2": "Projects", "t3": "Method", "t4": "Before &amp; After", "t5": "About", "t6": "Contact", "t8": "Start a project", "t9": "<i></i> Available for new projects", "t10": "Advertising · Branding · Creative direction", "t11": "Advertising that creates desire and <em>memorable brands.</em>", "t12": "Advertising professional in Umuarama, PR. I combine positioning, visual craft and audiovisual storytelling for brands that want to be remembered and chosen.", "t13": "View projects <span aria-hidden=\"true\">→</span>", "t14": "Build my brief", "t16": "<b data-count=\"7\" data-suffix=\"+\">7+</b><span>years in the market</span>", "t17": "<b data-count=\"8\">8</b><span>featured case studies</span>", "t18": "<b>XX+</b><span>brands served · real figure goes here</span>", "t19": "Specialties", "t20": "From concept to <em>delivery</em>, all under the same direction.", "t21": "One creative mind handling strategy, visuals and storytelling. The brand stays consistent across every touchpoint.", "t22": "Branding &amp; identity", "t23": "Positioning, naming, logo and a visual system that make the brand recognizable.", "t24": "Art direction", "t25": "A consistent visual language across pieces, campaigns and institutional materials.", "t26": "360° campaigns", "t27": "A creative concept that unfolds across media, point of sale, digital and audiovisual.", "t28": "Audiovisual production", "t29": "Scripting, direction and post-production for institutional and advertising films.", "t30": "Motion design", "t31": "2D and 3D animation that brings movement to the brand and explains ideas clearly.", "t32": "Strategic copywriting", "t33": "Copy that supports the concept, persuades and sounds like the brand.", "t34": "Packaging design", "t35": "Packaging that stands out on the shelf and tells the product's story.", "t36": "Social media", "t37": "Editorial line and art direction for social channels with presence and identity.", "t38": "Portfolio", "t39": "Success <em>stories</em>.", "t40": "Eight works of branding, campaigns, audiovisual and social media. Tap a case to see the details.", "t41": "Illustrative covers made for this prototype. The real images and videos of each case take their place.", "t42": "Method", "t43": "A clear process, <em>from brief to result.</em>", "t44": "You always know which stage the project is in and what comes next, with no surprises.", "t45": "Immersion", "t46": "I learn the business, the audience and the competition before designing anything.", "t47": "Strategy", "t48": "I define the positioning and the concept that will guide every creative decision.", "t49": "Creation", "t50": "I develop the identity, the pieces and the films, with approvals at every phase.", "t51": "Delivery and evolution", "t52": "I hand over the files and the usage guide, and follow the brand after launch.", "t53": "Before &amp; After", "t54": "What changes when a brand is <em>well directed.</em>", "t55": "Drag to compare. Illustrative example: the real before-and-afters of the work go here.", "t59": "<span class=\"big\" aria-hidden=\"true\">LV</span><small>Lucas's professional photo goes here</small>", "t60": "About", "t61": "Advertising professional graduated in Umuarama, PR, with more than seven years in the market. I create <em>brands that people remember, desire and choose</em>, from positioning to film.", "t62": "Experience", "t63": "<b>Freelancer and consultant</b><span>2023 · present</span>", "t64": "<b>Mid-level advertising professional</b><span>Agency in Northwest Paraná · 2020 to 2023</span>", "t65": "Education", "t66": "<b>Advertising and creative studies</b><span>2016 to 2020</span>", "t67": "Testimonials", "t68": "People who worked with Lucas <em>recommend him.</em>", "t69": "Real client testimonials, with permission, go here.", "t70": "Name · company · real testimonial", "t71": "Name · company · real testimonial", "t72": "Name · company · real testimonial", "t73": "Guided brief", "t74": "Tell us about your project in <em>three steps.</em>", "t75": "Answer in a few minutes and get a suggestion of where to start. The summary goes ready for Lucas, so you don't have to explain everything again.", "t76": "Takes about two minutes", "t77": "You see the summary before sending", "t78": "No commitment and no sign-up", "t79": "Step 1 of 3", "t80": "What do you need?", "t81": "Choose at least one option.", "t82": "Continue →", "t83": "Step 2 of 3", "t84": "Timing and deadline", "t85": "What stage is the brand at?", "t86": "What deadline do you have in mind?", "t87": "Investment range (optional)", "t88": "Choose the brand's stage and the deadline.", "t89": "← Back", "t90": "Continue →", "t91": "Step 3 of 3", "t92": "How do we reach you?", "t93": "← Back", "t94": "See my brief", "t95": "Done", "t96": "Your brief", "t97": "Initial suggestion. Scope and deadline are defined in a conversation with Lucas.", "t98": "Copy summary", "t99": "Start over", "t100": "Contact", "t101": "Let's create something <em>memorable?</em>", "t102": "Email", "t104": "Instagram", "t106": "<span>City</span>Umuarama · Paraná", "t107": "<span>Hours</span>Monday to Friday, 8am to 6pm", "t108": "Prefer to start with the brief?", "t109": "In two minutes you organize the project and know where to begin.", "t110": "Build my brief", "t111": "Write by email", "t112": "<span>© Lucas Vieira · Advertising, Branding &amp; Creative Direction</span><span>Proposal prototype · not the official website</span>", "x1": "Your name", "x2": "Company or brand", "x3": "WhatsApp or email", "x4": "Brand website or Instagram", "x5": "Anything important about the project? (optional)", "x6": "Before", "x7": "After", "x8": "<span><b>Lucas Vieira</b>Creative direction</span><span>Watch the reel</span>", "x9": "Example Coffee", "x10": "ARTISAN ROAST", "x11": "EXAMPLE COFFEE", "x12": "The best coffee in the region!!!", "x13": "Traditional · Strong · 250g", "x14": "Quality and flavor since forever"};
-  var EN_DYN = {"Direção de arte": "Art direction", "Campanhas 360°": "360° campaigns", "Embalagens": "Packaging", "Todos": "All", "Campanhas": "Campaigns", "Social & Arte": "Social & Art", "Branding e embalagens": "Branding and packaging", "Campanha 360°": "360° campaign", "Vídeo e motion 3D": "Video and 3D motion", "Vídeo institucional": "Institutional video", "Campanha": "Campaign", "Identidade visual": "Visual identity", "Conceito criativo": "Creative concept", "Peças multicanal": "Multichannel pieces", "Roteiro e direção": "Scripting and direction", "Motion 3D": "3D motion", "Pós-produção": "Post-production", "Aplicações da marca": "Brand applications", "Linha editorial": "Editorial line", "Peças para redes": "Social media pieces", "Roteiro": "Script", "Direção": "Direction", "Edição": "Editing", "Peças da campanha": "Campaign pieces", "Peças institucionais": "Institutional pieces", "Grão Nobre Café": "Grão Nobre Coffee", "Verão em Umuarama": "Summer in Umuarama", "Vieira Calçados": "Vieira Footwear", "Rádio Difusora · Manifesto": "Difusora Radio · Manifesto", "Colégio Novo Rumo": "Novo Rumo School", "Abrir case": "Open case", "Anterior": "Previous", "Próximo case": "Next case", "Fechar": "Close", "Desafio": "Challenge", "Solução": "Solution", "Resultado": "Result", "Entregas ilustrativas. Desafio, solução e resultados reais entram aqui, com números quando houver.": "Illustrative deliverables. The real challenge, solution and results go here, with numbers when available.", "Quero um projeto assim": "I want a project like this", "O vídeo real do Lucas (YouTube, Vimeo ou arquivo) entra aqui e abre em tela cheia.": "Lucas's real video (YouTube, Vimeo or file) goes here and opens full screen.", "Branding & identidade": "Branding & identity", "Vídeo & motion": "Video & motion", "Design de embalagens": "Packaging design", "Marca nova": "New brand", "Reposicionar a marca": "Repositioning the brand", "Lançar um produto": "Launching a product", "Ampliar uma campanha": "Expanding a campaign", "Urgente (até 30 dias)": "Urgent (within 30 days)", "De 1 a 2 meses": "1 to 2 months", "3 meses ou mais": "3 months or more", "Flexível": "Flexible", "Ainda não sei": "I don't know yet", "Até R$ 5 mil": "Up to R$ 5k", "R$ 5 a 15 mil": "R$ 5k to 15k", "R$ 15 a 40 mil": "R$ 15k to 40k", "Acima de R$ 40 mil": "Over R$ 40k", "Projeto integrado: marca + campanha": "Integrated project: brand + campaign", "Começa pela imersão e pelo posicionamento, segue para a identidade e depois para o conceito da campanha e suas peças.": "It starts with immersion and positioning, moves on to the identity and then to the campaign concept and its pieces.", "Projeto de identidade de marca": "Brand identity project", "Imersão, posicionamento, sistema visual e guia de uso para a marca ser aplicada com consistência.": "Immersion, positioning, visual system and a usage guide so the brand is applied consistently.", "Conceito criativo e plano de peças para os canais certos, com direção de arte e textos alinhados.": "A creative concept and a plan of pieces for the right channels, with aligned art direction and copy.", "Produção audiovisual": "Audiovisual production", "Roteiro, direção e pós-produção, com motion quando ajudar a explicar a ideia.": "Scripting, direction and post-production, with motion when it helps explain the idea.", "Direção de arte recorrente": "Ongoing art direction", "Linha editorial e padrão visual para as redes, com entregas mensais.": "An editorial line and visual standard for social channels, with monthly deliveries.", "Projeto sob medida": "Tailor-made project", "Uma conversa inicial define o melhor caminho para o que você precisa.": "An initial conversation defines the best path for what you need.", "Como o prazo é curto, a imersão acontece em formato enxuto e as entregas essenciais vêm primeiro.": "Since the deadline is short, the immersion happens in a lean format and the essential deliverables come first.", "Com vários serviços juntos, vale dividir o projeto em fases.": "With several services together, it is worth splitting the project into phases.", "Preencha seu nome.": "Please enter your name.", "Informe um WhatsApp com DDD ou um e-mail válido.": "Enter a WhatsApp number with area code or a valid email.", "Preciso de": "I need", "Momento": "Stage", "Prazo": "Deadline", "Investimento": "Investment", "Nome": "Name", "Marca": "Brand", "Contato": "Contact", "Site ou Instagram": "Website or Instagram", "Sobre o projeto": "About the project", "Não informado": "Not provided", "Prefiro conversar": "I prefer to talk", "Olá, Lucas! Vim pelo seu site e montei meu briefing:": "Hi, Lucas! I came through your website and put together my brief:", "Sugestão inicial do site:": "Initial suggestion from the site:", "Podemos conversar?": "Can we talk?", "Briefing de projeto": "Project brief", "Enviar pelo WhatsApp": "Send via WhatsApp", "Enviar por e-mail": "Send by email", "Copiado ✓": "Copied ✓", "Copiar resumo": "Copy summary", "Tema escuro ativo. Mudar para claro": "Dark theme on. Switch to light", "Tema claro ativo. Mudar para escuro": "Light theme on. Switch to dark", "Mudar idioma para inglês (Switch to English)": "Switch language to Portuguese (Mudar para português)"};
-  var ATTRS = [[".brand", "aria-label", "Lucas Vieira, home"], ["#reel", "aria-label", "Watch the showreel"], ["#filters", "aria-label", "Filter projects"], ["#baR", "aria-label", "Compare before and after"], ["#needs", "aria-label", "Choose the services"], ["#fNome", "placeholder", "First and last name"], ["#fEmp", "placeholder", "Brand name"], ["#fLink", "placeholder", "@yourbrand"], ["#fMsg", "placeholder", "References, goals, what must not be missing…"]];
+  var EN_STATIC = {"t0": "Proposal prototype prepared by Levy · this is not Lucas Vieira's official website. Images, video and testimonials are placeholders for the real material.", "t1": "<span class=\"mono\">LV</span><span><b>Lucas Vieira</b><small>Advertising &amp; Creative Direction</small></span>", "t2": "Projects", "t3": "G-STIC", "t4": "For whom", "t5": "About", "t6": "Contact", "t8": "Start a project", "t9": "<i></i> Available for new projects", "t10": "Planning • Strategy • Market intelligence", "t11": "Communication strategy driven by <em>data, behavior and business goals.</em>", "t12": "I develop communication and marketing strategies based on market analysis, consumer behavior and business goals, integrating positioning, media and results.", "t13": "View projects <span aria-hidden=\"true\">→</span>", "t14": "Talk to me", "t16": "<b data-count=\"7\" data-suffix=\"+\">7+</b><span>years in the market</span>", "t17": "<b data-count=\"8\">8</b><span>featured case studies</span>", "t18": "<b>XX+</b><span>brands served · real figure goes here</span>", "t19": "What I do", "t20": "Strategy that integrates analysis, communication and <em>results.</em>", "t22": "Strategic planning", "t23": "Business diagnosis, market analysis and definition of opportunities, goals and direction.", "t24": "Media and performance strategy", "t25": "Planning, management and optimization of Meta Ads and Google Ads campaigns, focused on acquisition and measurable results.", "t26": "Creative direction", "t27": "Development of concepts, visual identity and direction of graphic and audiovisual pieces aligned with the strategy.", "t38": "Portfolio", "t39": "Success <em>stories</em>.", "t40": "Get to know some projects, challenges and results from my professional work.", "t41": "Illustrative covers made for this prototype. The real images and videos of each case take their place.", "t42": "Method", "t43": "G-STIC, <em>my way.</em>", "t44": "The problem isn't always where everyone is looking.", "t53": "Fit", "t54": "Who it's for, <em>who it's not for.</em>", "t55": "Drag to choose which side you are on.", "t59": "<span class=\"big\" aria-hidden=\"true\">LV</span><small>Lucas's professional photo goes here</small>", "t60": "Who I am", "t61": "I am Lucas Vieira, an advertising professional with a special interest in <em>planning, research and consumer behavior.</em> I like to understand what moves the market, how people relate to brands and how those perceptions can become communication strategies.", "t62": "Experience", "t63": "<b>Freelancer and consultant</b><span>2023 · present</span>", "t64": "<b>Mid-level advertising professional</b><span>Agency in Northwest Paraná · 2020 to 2023</span>", "t65": "Education", "t66": "<b>Advertising and creative studies</b><span>2016 to 2020</span>", "t67": "Testimonials", "t68": "People who worked with me <em>recommend me.</em>", "t69": "Some impressions from people who followed my work up close.", "t70": "Name · company · real testimonial", "t71": "Name · company · real testimonial", "t72": "Name · company · real testimonial", "t73": "Guided brief", "t74": "Tell us about your project in <em>three steps.</em>", "t75": "Answer in a few minutes and get a suggestion of where to start. The summary goes ready for Lucas, so you don't have to explain everything again.", "t76": "Takes about two minutes", "t77": "You see the summary before sending", "t78": "No commitment and no sign-up", "t79": "Step 1 of 3", "t80": "What does your company need?", "t81": "Choose at least one option.", "t82": "Continue →", "t83": "Step 2 of 3", "t84": "Timing and deadline", "t85": "What stage is the brand at?", "t86": "What deadline do you have in mind?", "t87": "Investment range (optional)", "t88": "Choose the brand's stage and the deadline.", "t89": "← Back", "t90": "Continue →", "t91": "Step 3 of 3", "t92": "How do we reach you?", "t93": "← Back", "t94": "See my brief", "t95": "Done", "t96": "Your brief", "t97": "Initial suggestion. Scope and deadline are defined in a conversation with Lucas.", "t98": "Copy summary", "t99": "Start over", "t100": "Contact", "t101": "Talk <em>to me!</em>", "t102": "Email", "t104": "Instagram", "t108": "Tell me what holds your business back the most?", "t109": "Fill in the brief and find out how your company's situation can reveal new opportunities!", "t110": "Write a brief", "t111": "Write an email", "t112": "<span>© Lucas Vieira · Advertising, Branding &amp; Creative Direction</span><span>Proposal prototype · not the official website</span>", "x1": "Your name", "x2": "Company or brand", "x3": "WhatsApp or email", "x4": "Brand website or Instagram", "x5": "Anything important about the project? (optional)", "x6": "It's for you", "x7": "It's not for you", "x8": "<span><b>Lucas Vieira</b>Creative direction</span><span>Watch the reel</span>", "m1t": "Objectives", "m1p": "Business diagnosis, market analysis and definition of objectives.", "m2t": "Strategy", "m2p": "Audience targeting, positioning, channels and value proposition.", "m3t": "Planning and execution", "m3p": "Structuring the actions, campaigns and resources needed.", "m4t": "Measurement", "m4p": "Tracking indicators, analyzing performance and evaluating results.", "m5t": "Optimization", "m5p": "Strategic adjustments based on data and on the opportunities identified.", "q1h": "It's for you if you:", "q2h": "It's not for you if you:", "q11": "already sell and want more predictable demand", "q12": "have a validated offer and budget to test", "q13": "accept deciding by cost per opportunity", "q14": "want to understand the why behind every choice", "q21": "only want posts to fill the feed", "q22": "expect miracles without budget", "q23": "demand a sales guarantee", "q24": "won't measure or change course when the numbers say so", "e0": "FREE e-book", "e1": "Your Business <em>Out of the Bubble</em>", "e2": "Tell me what holds your business back the most and get your free e-book. Discover how knowing your customers better, understanding your market and planning your communication can open new opportunities for your business.", "e4": "What should I call you?", "e5": "What is your company's name?", "e6": "Enter your best email:", "e7": "What does your company offer, and to whom?", "e8": "What is your main challenge today?", "e9": "Do you already invest in ads?", "e10": "Send answers", "e12": "Your e-book is unlocked", "e14": "Download e-book"};
+  var EN_DYN = {"Direção de arte": "Art direction", "Campanhas 360°": "360° campaigns", "Embalagens": "Packaging", "Todos": "All", "Campanhas": "Campaigns", "Social & Arte": "Social & Art", "Branding e embalagens": "Branding and packaging", "Campanha 360°": "360° campaign", "Vídeo e motion 3D": "Video and 3D motion", "Vídeo institucional": "Institutional video", "Campanha": "Campaign", "Identidade visual": "Visual identity", "Conceito criativo": "Creative concept", "Peças multicanal": "Multichannel pieces", "Roteiro e direção": "Scripting and direction", "Motion 3D": "3D motion", "Pós-produção": "Post-production", "Aplicações da marca": "Brand applications", "Linha editorial": "Editorial line", "Peças para redes": "Social media pieces", "Roteiro": "Script", "Direção": "Direction", "Edição": "Editing", "Peças da campanha": "Campaign pieces", "Peças institucionais": "Institutional pieces", "Grão Nobre Café": "Grão Nobre Coffee", "Verão em Umuarama": "Summer in Umuarama", "Vieira Calçados": "Vieira Footwear", "Rádio Difusora · Manifesto": "Difusora Radio · Manifesto", "Colégio Novo Rumo": "Novo Rumo School", "Abrir case": "Open case", "Anterior": "Previous", "Próximo case": "Next case", "Fechar": "Close", "Desafio": "Challenge", "Solução": "Solution", "Resultado": "Result", "Entregas ilustrativas. Desafio, solução e resultados reais entram aqui, com números quando houver.": "Illustrative deliverables. The real challenge, solution and results go here, with numbers when available.", "Quero um projeto assim": "I want a project like this", "O vídeo real do Lucas (YouTube, Vimeo ou arquivo) entra aqui e abre em tela cheia.": "Lucas's real video (YouTube, Vimeo or file) goes here and opens full screen.", "Branding & identidade": "Branding & identity", "Vídeo & motion": "Video & motion", "Design de embalagens": "Packaging design", "Marca nova": "New brand", "Reposicionar a marca": "Repositioning the brand", "Lançar um produto": "Launching a product", "Ampliar uma campanha": "Expanding a campaign", "Urgente (até 30 dias)": "Urgent (within 30 days)", "De 1 a 2 meses": "1 to 2 months", "3 meses ou mais": "3 months or more", "Flexível": "Flexible", "Ainda não sei": "I don't know yet", "Até R$ 5 mil": "Up to R$ 5k", "R$ 5 a 15 mil": "R$ 5k to 15k", "R$ 15 a 40 mil": "R$ 15k to 40k", "Acima de R$ 40 mil": "Over R$ 40k", "Projeto integrado: marca + campanha": "Integrated project: brand + campaign", "Começa pela imersão e pelo posicionamento, segue para a identidade e depois para o conceito da campanha e suas peças.": "It starts with immersion and positioning, moves on to the identity and then to the campaign concept and its pieces.", "Projeto de identidade de marca": "Brand identity project", "Imersão, posicionamento, sistema visual e guia de uso para a marca ser aplicada com consistência.": "Immersion, positioning, visual system and a usage guide so the brand is applied consistently.", "Conceito criativo e plano de peças para os canais certos, com direção de arte e textos alinhados.": "A creative concept and a plan of pieces for the right channels, with aligned art direction and copy.", "Produção audiovisual": "Audiovisual production", "Roteiro, direção e pós-produção, com motion quando ajudar a explicar a ideia.": "Scripting, direction and post-production, with motion when it helps explain the idea.", "Direção de arte recorrente": "Ongoing art direction", "Linha editorial e padrão visual para as redes, com entregas mensais.": "An editorial line and visual standard for social channels, with monthly deliveries.", "Projeto sob medida": "Tailor-made project", "Uma conversa inicial define o melhor caminho para o que você precisa.": "An initial conversation defines the best path for what you need.", "Como o prazo é curto, a imersão acontece em formato enxuto e as entregas essenciais vêm primeiro.": "Since the deadline is short, the diagnosis happens in a lean format and the essential deliverables come first.", "Com vários serviços juntos, vale dividir o projeto em fases.": "With several services together, it is worth splitting the project into phases.", "Preencha seu nome.": "Please enter your name.", "Informe um WhatsApp com DDD ou um e-mail válido.": "Enter a WhatsApp number with area code or a valid email.", "Preciso de": "I need", "Momento": "Stage", "Prazo": "Deadline", "Investimento": "Investment", "Nome": "Name", "Marca": "Brand", "Contato": "Contact", "Site ou Instagram": "Website or Instagram", "Sobre o projeto": "About the project", "Não informado": "Not provided", "Prefiro conversar": "I prefer to talk", "Olá, Lucas! Vim pelo seu site e montei meu briefing:": "Hi, Lucas! I came through your website and put together my brief:", "Sugestão inicial do site:": "Initial suggestion from the site:", "Podemos conversar?": "Can we talk?", "Briefing de projeto": "Project brief", "Enviar pelo WhatsApp": "Send via WhatsApp", "Enviar por e-mail": "Send by email", "Copiado ✓": "Copied ✓", "Copiar resumo": "Copy summary", "Tema escuro ativo. Mudar para claro": "Dark theme on. Switch to light", "Tema claro ativo. Mudar para escuro": "Light theme on. Switch to dark", "Mudar idioma para inglês (Switch to English)": "Switch language to Portuguese (Mudar para português)", "Estratégia": "Strategy", "Planejamento": "Planning", "Posicionamento": "Positioning", "Pesquisa": "Research", "Performance": "Performance", "Planejamento estratégico": "Strategic planning", "Estratégia de mídia e performance": "Media and performance strategy", "Direção criativa": "Creative direction", "Atrair mais clientes": "Attract more customers", "Fortalecer minha marca": "Strengthen my brand", "Melhorar minha comunicação": "Improve my communication", "Vender mais": "Sell more", "Outro": "Other", "Sim": "Yes", "Não": "No", "Projeto completo: estratégia, mídia e criação": "Full project: strategy, media and creative", "Começa pelo diagnóstico e pelos objetivos, passa pela estratégia de canais e pela gestão das campanhas, e chega à direção criativa das peças.": "It starts with the diagnosis and objectives, moves through channel strategy and campaign management, and ends in the creative direction of the pieces.", "Estratégia integrada: planejamento + mídia": "Integrated strategy: planning + media", "Começa pelo diagnóstico e pelos objetivos, segue para a estratégia de canais e depois para a gestão e otimização das campanhas.": "It starts with the diagnosis and objectives, moves on to channel strategy and then to campaign management and optimization.", "Planejamento + direção criativa": "Planning + creative direction", "Diagnóstico e estratégia de comunicação, com conceito e peças alinhados ao posicionamento definido.": "Diagnosis and communication strategy, with concept and pieces aligned to the defined positioning.", "Mídia + direção criativa": "Media + creative direction", "Campanhas de performance com peças e conceito criados para converter e ser mensurados.": "Performance campaigns with pieces and concepts created to convert and be measured.", "Diagnóstico de negócio, análise de mercado e definição de oportunidades, objetivos e direcionamentos.": "Business diagnosis, market analysis and definition of opportunities, goals and direction.", "Planejamento, gestão e otimização de campanhas no Meta Ads e Google Ads, com foco em aquisição e mensuração de resultados.": "Planning, management and optimization of Meta Ads and Google Ads campaigns, focused on acquisition and measurable results.", "Desenvolvimento de conceitos, identidade visual e direcionamento de peças gráficas e audiovisuais alinhados à estratégia.": "Development of concepts, visual identity and direction of graphic and audiovisual pieces aligned with the strategy.", "Informe seu nome.": "Enter your name.", "Informe um e-mail válido.": "Enter a valid email.", "Obrigado, {n}! Seu e-book está liberado. Clique abaixo para baixar.": "Thank you, {n}! Your e-book is unlocked. Click below to download.", "O arquivo do e-book entra aqui assim que estiver pronto.": "The e-book file goes here as soon as it is ready."};
+  var ATTRS = [[".brand", "aria-label", "Lucas Vieira, home"], ["#reel", "aria-label", "Watch the showreel"], ["#filters", "aria-label", "Filter projects"], ["#baR", "aria-label", "Drag to choose which side you are on"], ["#ebDes", "aria-label", "What is your main challenge today?"], ["#ebAds", "aria-label", "Do you already invest in ads?"], ["#needs", "aria-label", "Choose the services"], ["#fNome", "placeholder", "First and last name"], ["#fEmp", "placeholder", "Brand name"], ["#fLink", "placeholder", "@yourbrand"], ["#fMsg", "placeholder", "References, goals, what must not be missing…"]];
   var TITLE_EN = "Lucas Vieira · Advertising, Branding & Creative Direction", DESC_EN = "Advertising professional in Umuarama, PR, Brazil. Branding, art direction, 360° campaigns and audiovisual production for brands that want to be remembered and desired.";
   var saved = null; try { saved = localStorage.getItem('lv-lang'); } catch(e){}
   var subs = [], pt = {};
@@ -36,15 +36,15 @@
   document.body.classList.remove('nojs');
   var $ = function(id){ return document.getElementById(id); };
   var tr = function(s){ return LV.tr(s); };
-  var WA = '';                                   /* ex.: '5544999999999'. Vazio = envia por e-mail. */
-  var EMAIL = 'contato@lucasvieira.com.br';
+  var WA = '5544988555619';                      /* vazio = envia por e-mail */
+  var EMAIL = 'lxcasvieira@gmail.com';
   function sendUrl(subject, body){
     return WA ? 'https://wa.me/' + WA + '?text=' + encodeURIComponent(body)
               : 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   }
 
   /* ---------- marquee ---------- */
-  var words = ['Branding','Direção de arte','Campanhas 360°','Audiovisual','Motion design','Copywriting','Embalagens','Social media'];
+  var words = ['Estratégia','Planejamento','Posicionamento','Pesquisa','Performance'];
   function renderMarquee(){ var m = ''; for (var r = 0; r < 4; r++) words.forEach(function(w){ m += '<span>' + tr(w) + '</span><span class="d">✦</span>'; }); $('mq').innerHTML = m; }
   renderMarquee();
 
@@ -53,7 +53,8 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){
     es.forEach(function(e){
       if (!e.isIntersecting) return;
-      e.target.classList.add('in'); io.unobserve(e.target);
+      var t = e.target; t.classList.add('in'); io.unobserve(t);
+      setTimeout(function(){ t.style.transitionDelay = ''; t.classList.add('done'); }, 1700);
       var b = e.target.querySelector('[data-count]');
       if (b && !reduce) count(b);
     });
@@ -64,7 +65,13 @@
       b.textContent = Math.round(t * e) + (p === 1 ? suf : ''); if (p < 1) requestAnimationFrame(f); }
     b.textContent = '0'; requestAnimationFrame(f);
   }
-  document.querySelectorAll('.rv').forEach(function(el){ if (io && !reduce) io.observe(el); else el.classList.add('in'); });
+  /* cada bloco sobe e aparece com suavidade; irmãos entram em sequência */
+  var seq = new Map();
+  document.querySelectorAll('.rv').forEach(function(el){
+    var p = el.parentNode, n = seq.get(p) || 0; seq.set(p, n + 1);
+    el.style.transitionDelay = Math.min(n * 110, 550) + 'ms';
+    if (io && !reduce) io.observe(el); else el.classList.add('in');
+  });
 
   /* ---------- cases ---------- */
   var CASES = [
@@ -77,7 +84,7 @@
     {t:'Studio Fit',        cat:'Campanhas',    sub:'Campanha',              y:2024, ent:['Conceito criativo','Peças da campanha'],           pal:['#0B0B0B','#1C1F10','#C8FF3D','#F4FFD0'], mo:'rings'},
     {t:'Colégio Novo Rumo', cat:'Social & Arte',sub:'Direção de arte',       y:2023, ent:['Direção de arte','Peças institucionais'],          pal:['#0F1B3D','#1C2F6B','#FFC83D','#FFF2C2'], mo:'compass'}
   ];
-  var NEED_BY_CAT = {'Branding':'Branding & identidade','Campanhas':'Campanha 360°','Audiovisual':'Vídeo & motion','Social & Arte':'Social media'};
+  var NEED_BY_CAT = {'Branding':'Direção criativa','Campanhas':'Estratégia de mídia e performance','Audiovisual':'Direção criativa','Social & Arte':'Direção criativa'};
 
   function cover(c, id){
     var p = c.pal, g = 'g' + id, s = '';
@@ -277,11 +284,11 @@
 
   /* ---------- before / after ---------- */
   var ba = $('ba'), bar = $('baR');
-  function setP(v){ ba.style.setProperty('--p', v + '%'); }
+  function setP(v){ ba.style.setProperty('--p', v + '%'); ba.style.setProperty('--n', (v / 100).toFixed(3)); }
   bar.addEventListener('input', function(){ setP(bar.value); });
 
   /* ---------- briefing wizard ---------- */
-  var NEEDS = ['Branding & identidade','Direção de arte','Campanha 360°','Vídeo & motion','Social media','Design de embalagens','Copywriting'];
+  var NEEDS = ['Planejamento estratégico','Estratégia de mídia e performance','Direção criativa'];
   var MOMS = ['Marca nova','Reposicionar a marca','Lançar um produto','Ampliar uma campanha'];
   var PRAZ = ['Urgente (até 30 dias)','De 1 a 2 meses','3 meses ou mais','Flexível'];
   var INVS = ['Ainda não sei','Até R$ 5 mil','R$ 5 a 15 mil','R$ 15 a 40 mil','Acima de R$ 40 mil'];
@@ -314,15 +321,17 @@
 
   function suggest(){
     var n = Object.keys(st.need), has = function(x){ return !!st.need[x]; }, t, p;
-    if (has('Branding & identidade') && has('Campanha 360°')){ t = 'Projeto integrado: marca + campanha'; p = 'Começa pela imersão e pelo posicionamento, segue para a identidade e depois para o conceito da campanha e suas peças.'; }
-    else if (has('Branding & identidade')){ t = 'Projeto de identidade de marca'; p = 'Imersão, posicionamento, sistema visual e guia de uso para a marca ser aplicada com consistência.'; }
-    else if (has('Campanha 360°')){ t = 'Campanha 360°'; p = 'Conceito criativo e plano de peças para os canais certos, com direção de arte e textos alinhados.'; }
-    else if (has('Vídeo & motion')){ t = 'Produção audiovisual'; p = 'Roteiro, direção e pós-produção, com motion quando ajudar a explicar a ideia.'; }
-    else if (has('Social media') || has('Direção de arte')){ t = 'Direção de arte recorrente'; p = 'Linha editorial e padrão visual para as redes, com entregas mensais.'; }
+    var P = has('Planejamento estratégico'), M = has('Estratégia de mídia e performance'), C = has('Direção criativa');
+    if (n.length >= 3){ t = 'Projeto completo: estratégia, mídia e criação'; p = 'Começa pelo diagnóstico e pelos objetivos, passa pela estratégia de canais e pela gestão das campanhas, e chega à direção criativa das peças.'; }
+    else if (P && M){ t = 'Estratégia integrada: planejamento + mídia'; p = 'Começa pelo diagnóstico e pelos objetivos, segue para a estratégia de canais e depois para a gestão e otimização das campanhas.'; }
+    else if (P && C){ t = 'Planejamento + direção criativa'; p = 'Diagnóstico e estratégia de comunicação, com conceito e peças alinhados ao posicionamento definido.'; }
+    else if (M && C){ t = 'Mídia + direção criativa'; p = 'Campanhas de performance com peças e conceito criados para converter e ser mensurados.'; }
+    else if (P){ t = 'Planejamento estratégico'; p = 'Diagnóstico de negócio, análise de mercado e definição de oportunidades, objetivos e direcionamentos.'; }
+    else if (M){ t = 'Estratégia de mídia e performance'; p = 'Planejamento, gestão e otimização de campanhas no Meta Ads e Google Ads, com foco em aquisição e mensuração de resultados.'; }
+    else if (C){ t = 'Direção criativa'; p = 'Desenvolvimento de conceitos, identidade visual e direcionamento de peças gráficas e audiovisuais alinhados à estratégia.'; }
     else { t = 'Projeto sob medida'; p = 'Uma conversa inicial define o melhor caminho para o que você precisa.'; }
     t = tr(t); p = tr(p);
     if (st.praz.indexOf('Urgente') === 0) p += ' ' + tr('Como o prazo é curto, a imersão acontece em formato enxuto e as entregas essenciais vêm primeiro.');
-    if (n.length >= 4) p += ' ' + tr('Com vários serviços juntos, vale dividir o projeto em fases.');
     return {t:t, p:p};
   }
   var lastMsg = '', R = null, e3k = '';
@@ -361,9 +370,43 @@
   $('redo').addEventListener('click', function(){ R = null; showE3(''); st = {need:{}, mom:'', praz:'', inv:'', step:1}; renderNeeds(); renderRest(); ['fNome','fEmp','fZap','fLink','fMsg'].forEach(function(i){ $(i).value = ''; }); showStep(1); });
   showStep(1);
 
+
+  /* ---------- e-book grátis ---------- */
+  var EBOOK_URL = '';                            /* link do PDF do e-book, quando estiver pronto */
+  var DES = ['Atrair mais clientes','Fortalecer minha marca','Melhorar minha comunicação','Vender mais','Outro'];
+  var ADS = ['Sim','Não'];
+  var eb = {des:'', ads:'', nome:'', done:false};
+  function ebOpts(id, list, key){
+    $(id).innerHTML = list.map(function(x){
+      var on = eb[key] === x;
+      return '<button type="button" class="opt' + (on ? ' on' : '') + '" aria-pressed="' + on + '" data-v="' + x + '">' + tr(x) + '</button>';
+    }).join('');
+  }
+  function ebRender(){ ebOpts('ebDes', DES, 'des'); ebOpts('ebAds', ADS, 'ads'); }
+  function ebMsg(){ $('ebMsg').textContent = tr('Obrigado, {n}! Seu e-book está liberado. Clique abaixo para baixar.').replace('{n}', eb.nome); }
+  ebRender();
+  [['ebDes','des'],['ebAds','ads']].forEach(function(p){
+    $(p[0]).addEventListener('click', function(e){ var b = e.target.closest('.opt'); if (!b) return; eb[p[1]] = (eb[p[1]] === b.dataset.v) ? '' : b.dataset.v; ebRender(); });
+  });
+  var ebErrK = '';
+  function ebErr(k){ var er = $('ebErr'); ebErrK = k; if (k){ er.textContent = tr(k); er.style.display = 'block'; } else er.style.display = 'none'; }
+  $('ebSend').addEventListener('click', function(){
+    var nome = $('fbNome').value.trim(), mail = $('fbMail').value.trim(); ebErr('');
+    if (nome.length < 2){ ebErr('Informe seu nome.'); $('fbNome').focus(); return; }
+    if (!/\S+@\S+\.\S+/.test(mail)){ ebErr('Informe um e-mail válido.'); $('fbMail').focus(); return; }
+    eb.nome = nome; eb.done = true; ebMsg();
+    $('ebForm').hidden = true; $('ebRes').style.display = 'block';
+  });
+  $('ebDl').addEventListener('click', function(){
+    if (EBOOK_URL){ window.open(EBOOK_URL, '_blank', 'noopener'); return; }
+    var n = $('ebNote'); n.textContent = tr('O arquivo do e-book entra aqui assim que estiver pronto.'); n.hidden = false;
+  });
+
   /* troca de idioma: refaz os trechos gerados por JavaScript */
   LV.onChange(function(){
-    renderMarquee(); renderCases(); renderNeeds(); renderRest();
+    renderMarquee(); renderCases(); renderNeeds(); renderRest(); ebRender();
+    if (eb.done) ebMsg(); if (ebErrK && $('ebErr').style.display === 'block') ebErr(ebErrK);
+    if (!$('ebNote').hidden) $('ebNote').textContent = tr('O arquivo do e-book entra aqui assim que estiver pronto.');
     if ($('md').classList.contains('open')) closeMd();
     if (xpOpen && !xpBusy) xpBody.innerHTML = sheetBody(xpIdx);
     if (R && $('res').style.display === 'block') renderResult();
@@ -445,84 +488,6 @@
   if (lb) lb.addEventListener('click', function(){ LV.set(LV.lang === 'pt' ? 'en' : 'pt'); });
   syncLang(); LV.onChange(syncLang);
 
-  /* ---------- animação de texto ao rolar: letras e palavras subindo ---------- */
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduce || !('IntersectionObserver' in window)) return;
-
-  /* seletor, modo ('chars' = letra por letra, 'words' = palavra por palavra), atraso extra em ms */
-  var TARGETS = [
-    ['.hero h1',        'chars', 150],
-    ['h2.t',            'chars', 0],
-    ['.ct h2',          'chars', 0],
-    ['.row h3',         'chars', 0],
-    ['.step h3',        'chars', 0],
-    ['.kicker',         'words', 0],
-    ['.eyebrow',        'words', 0],
-    ['.hero p.lead',    'words', 500],
-    ['.sub',            'words', 250],
-    ['.about .bio',     'words', 100],
-    ['.row p',          'words', 150],
-    ['.step p',         'words', 150],
-    ['.box h3',         'words', 0],
-    ['.box p',          'words', 150]
-  ];
-
-  function splitInto(node, mode, st){
-    Array.prototype.slice.call(node.childNodes).forEach(function(n){
-      if (n.nodeType === 3){
-        var frag = document.createDocumentFragment();
-        n.nodeValue.split(/(\s+)/).forEach(function(tok){
-          if (!tok) return;
-          if (/^\s+$/.test(tok)){ frag.appendChild(document.createTextNode(' ')); return; }
-          var w = document.createElement('span'); w.className = 'lv-w';
-          var parts = mode === 'chars' ? Array.from(tok) : [tok];
-          parts.forEach(function(p){
-            var c = document.createElement('span'); c.className = 'lv-c'; c.textContent = p;
-            var step = mode === 'chars' ? 24 : 55;
-            c.style.setProperty('--d', Math.min(st.i * step, 1000) + st.base);
-            st.i++; w.appendChild(c);
-          });
-          frag.appendChild(w);
-        });
-        n.parentNode.replaceChild(frag, n);
-      } else if (n.nodeType === 1){
-        splitInto(n, mode, st);
-      }
-    });
-  }
-
-  function build(it){
-    var el = it.el;
-    el.classList.remove('rv');                       /* o texto passa a ter a própria animação */
-    var inner = document.createElement('span'); inner.setAttribute('aria-hidden', 'true');
-    while (el.firstChild) inner.appendChild(el.firstChild);
-    var sr = document.createElement('span'); sr.className = 'sr'; sr.textContent = inner.textContent;
-    el.appendChild(sr); el.appendChild(inner);
-    splitInto(inner, it.mode, {i:0, base:it.base});
-  }
-
-  var items = [], seen = [];
-  TARGETS.forEach(function(t){
-    document.querySelectorAll(t[0]).forEach(function(el){
-      if (seen.indexOf(el) > -1) return; seen.push(el);
-      var it = {el:el, mode:t[1], base:t[2]}; items.push(it); build(it);
-    });
-  });
-
-  var io2 = new IntersectionObserver(function(es){
-    es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('is-in'); io2.unobserve(e.target); } });
-  }, {threshold:.2, rootMargin:'0px 0px -6% 0px'});
-  items.forEach(function(it){ io2.observe(it.el); });
-
-  /* ao trocar o idioma, o texto novo sobe de novo */
-  LV.onChange(function(){
-    items.forEach(function(it){
-      if (!it.el.hasAttribute('data-i18n')) return;
-      it.el.classList.remove('is-in'); build(it);
-      void it.el.offsetWidth;                        /* fixa o estado inicial antes de animar */
-      io2.observe(it.el);
-    });
-  });
 })();
 
 (function(){
