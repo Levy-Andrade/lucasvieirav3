@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lucas Vieira · Publicidade, Branding & Direção Criativa</title>
-<meta name="description" content="Publicitário em Umuarama, PR. Branding, direção de arte, campanhas 360° e produção audiovisual para marcas que querem ser lembradas e desejadas.">
+<title>Super Publicitário · Publicidade, Branding & Direção Criativa</title>
+<meta name="description" content="Super Publicitário, em Umuarama, PR. Branding, direção de arte, campanhas 360° e produção audiovisual para marcas que querem ser lembradas e desejadas.">
 <meta name="theme-color" content="#08080B">
 <script>try{if(localStorage.getItem("lv-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
@@ -13,13 +13,13 @@
 <canvas id="bgCanvas" aria-hidden="true"></canvas>
 <div class="progress" id="pgBar" aria-hidden="true"></div>
 
-<div data-i18n="t0" class="ribbon">Protótipo de proposta preparado por Levy · este não é o site oficial de Lucas Vieira. Imagens, vídeo e depoimentos são espaços para o material real.</div>
+<div data-i18n="t0" class="ribbon">Protótipo de proposta preparado por Levy · este não é o site oficial do Super Publicitário. Imagens, vídeo e depoimentos são espaços para o material real.</div>
 
 <header class="nav">
   <div class="wrap">
-    <a data-i18n="t1" class="brand" href="#top" aria-label="Lucas Vieira, início">
-      <span class="mono">LV</span>
-      <span><b>Lucas Vieira</b><small>Publicidade &amp; Direção Criativa</small></span>
+    <a data-i18n="t1" class="brand" href="#top" aria-label="Super Publicitário, início">
+      <span class="mono">SP</span>
+      <span><b>Super Publicitário</b><small>Publicidade &amp; Direção Criativa</small></span>
     </a>
     <ul>
       <li><a data-i18n="t2" href="#projetos">Projetos</a></li>
@@ -62,21 +62,14 @@
       </svg>
       <span class="tag">Showreel</span>
       <span class="play" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 30 30"><path d="M10 6l15 9-15 9z" fill="#08080B"/></svg></span>
-      <span class="cap" data-i18n="x8"><span><b>Lucas Vieira</b>Direção criativa</span><span>Assistir ao reel</span></span>
+      <span class="cap" data-i18n="x8"><span><b>Super Publicitário</b>Direção criativa</span><span>Assistir ao reel</span></span>
     </button>
   </div>
 </section>
 
 <div class="strip" aria-hidden="true"><div class="track" id="mq"></div></div>
 
-<!-- COUNTERS -->
-<section class="counters">
-  <div class="wrap cgrid">
-    <div data-i18n="t16" class="c rv"><b data-count="7" data-suffix="+">7+</b><span>anos de mercado</span></div>
-    <div data-i18n="t17" class="c rv"><b data-count="8">8</b><span>cases em destaque</span></div>
-    <div data-i18n="t18" class="c ph rv"><b>XX+</b><span>marcas atendidas · dado real entra aqui</span></div>
-  </div>
-</section>
+<!-- Os contadores (7+, 8, XX+) saíram a pedido do cliente. Espaço livre para um bloco futuro. -->
 
 <!-- SERVICES -->
 <section class="s ivory" id="servicos">
@@ -84,9 +77,9 @@
     <div data-i18n="t19" class="eyebrow rv">Atuação</div>
     <h2 data-i18n="t20" class="t rv">Estratégia que integra análise, comunicação e <em>resultados.</em></h2>
     <div class="svc">
-      <div class="row rv"><span class="n">01</span><h3 data-i18n="t22">Planejamento estratégico</h3><p data-i18n="t23">Diagnóstico de negócio, análise de mercado e definição de oportunidades, objetivos e direcionamentos.</p><span class="ar">→</span></div>
-      <div class="row rv"><span class="n">02</span><h3 data-i18n="t24">Estratégia de mídia e performance</h3><p data-i18n="t25">Planejamento, gestão e otimização de campanhas no Meta Ads e Google Ads, com foco em aquisição e mensuração de resultados.</p><span class="ar">→</span></div>
-      <div class="row rv"><span class="n">03</span><h3 data-i18n="t26">Direção criativa</h3><p data-i18n="t27">Desenvolvimento de conceitos, identidade visual e direcionamento de peças gráficas e audiovisuais alinhados à estratégia.</p><span class="ar">→</span></div>
+      <div class="row rv"><span class="n">01</span><h3 data-i18n="t22">Planejamento estratégico</h3><p data-i18n="t23">Diagnóstico de negócio, análise de mercado e definição de oportunidades, objetivos e direcionamentos.</p><a class="ar" id="ar1" href="#briefing" aria-label="Iniciar projeto"><span aria-hidden="true">→</span></a></div>
+      <div class="row rv"><span class="n">02</span><h3 data-i18n="t24">Estratégia de mídia e performance</h3><p data-i18n="t25">Planejamento, gestão e otimização de campanhas no Meta Ads e Google Ads, com foco em aquisição e mensuração de resultados.</p><a class="ar" id="ar2" href="#briefing" aria-label="Iniciar projeto"><span aria-hidden="true">→</span></a></div>
+      <div class="row rv"><span class="n">03</span><h3 data-i18n="t26">Direção criativa</h3><p data-i18n="t27">Desenvolvimento de conceitos, identidade visual e direcionamento de peças gráficas e audiovisuais alinhados à estratégia.</p><a class="ar" id="ar3" href="#briefing" aria-label="Iniciar projeto"><span aria-hidden="true">→</span></a></div>
     </div>
   </div>
 </section>
@@ -126,21 +119,66 @@
     <h2 data-i18n="t54" class="t rv">Para quem é, <em>para quem não é.</em></h2>
     <p data-i18n="t55" class="sub rv">Arraste para escolher de qual lado você está.</p>
     <div class="ba pq rv" id="ba" style="--p:50%">
-      <span class="lab l" data-i18n="x6">É para você</span><span class="lab r" data-i18n="x7">Não é para você</span>
-      <div class="layer after" aria-hidden="true"></div>
-      <div class="layer before" aria-hidden="true"></div>
-      <div class="cols">
-        <div class="col yes"><h3 data-i18n="q1h">É para você que:</h3><ul>
-<li data-i18n="q11">já vende e quer demanda mais previsível</li>
-<li data-i18n="q12">tem oferta validada e verba para testar</li>
-<li data-i18n="q13">aceita decidir por custo por oportunidade</li>
-<li data-i18n="q14">quer entender o porquê de cada escolha</li>
-      </ul></div>
+      <!-- lado esquerdo: NÃO é para você (gráfico vermelho caindo). A figura fica atrás do texto oposto e aparece ao arrastar -->
+      <div class="layer before">
+        <div class="chart" aria-hidden="true"><i style="--h:94%;--d:0"></i><i style="--h:86%;--d:1"></i><i style="--h:80%;--d:2"></i><i style="--h:70%;--d:3"></i><i style="--h:62%;--d:4"></i><i style="--h:50%;--d:5"></i><i style="--h:40%;--d:6"></i><i style="--h:28%;--d:7"></i><i style="--h:18%;--d:8"></i><i style="--h:10%;--d:9"></i></div>
+        <!-- para usar foto: troque o svg abaixo por <img class="fig" src="empresario-pensativo.png" alt=""> -->
+        <svg class="fig" viewBox="0 0 400 440" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+<defs><linearGradient id="sn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#363C50"/><stop offset="1" stop-color="#242838"/></linearGradient></defs>
+<g class="body"><path d="M72 440V322Q72 262 140 246L178 232H222L260 246Q328 262 328 322V440Z" fill="url(#sn)"/>
+<path d="M172 226L200 330L228 226L212 214H188Z" fill="#F4F1EA"/><path d="M193 250h14l5 14-4 6 9 66-17 22-17-22 9-66-4-6z" fill="#B8402F"/>
+<path d="M172 226L146 250L160 292L148 300L192 400L200 336Z M228 226L254 250L240 292L252 300L208 400L200 336Z" fill="#454C63"/></g>
+<g class="tilt"><path d="M182 190h36v34q-18 22-36 0z" fill="#A9714E"/><ellipse cx="152" cy="146" rx="9" ry="14" fill="#B67C57"/><ellipse cx="248" cy="146" rx="9" ry="14" fill="#B67C57"/>
+<path d="M153 120Q153 78 200 78T247 120V152Q247 206 200 210Q153 206 153 152Z" fill="#C98F69"/>
+<path d="M147 134Q138 60 196 54Q262 48 254 134L246 132Q246 104 230 98Q196 108 168 98Q155 106 154 134Z" fill="#2A1E18"/>
+<path d="M168 128q12-10 24-1M208 123q14-4 24 7" fill="none" stroke="#2A1E18" stroke-width="5" stroke-linecap="round"/>
+<g class="eyes" fill="#2A1E18"><circle cx="184" cy="143" r="4.6"/><circle cx="222" cy="143" r="4.6"/></g>
+<path d="M201 146l-5 20 8 2" fill="none" stroke="#A9714E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M188 187q10-7 22-2" fill="none" stroke="#7C4630" stroke-width="4.5" stroke-linecap="round"/></g>
+<path d="M306 292Q338 350 304 402L238 262" fill="none" stroke="#454C63" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M246 278l-12-24" stroke="#F4F1EA" stroke-width="38"/>
+<path d="M210 212q-6-14 8-16l22 2 4-26q3-10 12-7 7 3 6 14l-4 42q-4 26-26 24-18-2-22-33z" fill="#C98F69"/><path d="M214 222h20M217 234h17" stroke="#A9714E" stroke-width="3" stroke-linecap="round"/>
+<path d="M92 320Q78 384 112 404H214" fill="none" stroke="#454C63" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="212" y="384" width="12" height="40" rx="4" fill="#F4F1EA"/><rect x="220" y="386" width="46" height="36" rx="17" fill="#C98F69"/>
+<rect x="0" y="418" width="400" height="22" fill="#171922"/><rect x="0" y="418" width="400" height="3" fill="#E5484D" fill-opacity=".7"/>
+<g class="qs"><text x="284" y="112" font-size="86">?</text><text x="92" y="104" font-size="58">?</text><text x="336" y="188" font-size="46">?</text></g></svg>
+        <span class="lab l" data-i18n="x7">Não é para você</span>
         <div class="col no"><h3 data-i18n="q2h">Não é para você que:</h3><ul>
 <li data-i18n="q21">quer só post para preencher feed</li>
 <li data-i18n="q22">espera milagre sem verba</li>
 <li data-i18n="q23">exige garantia de venda</li>
 <li data-i18n="q24">não aceita medir nem mudar rota quando o número pede</li>
+      </ul></div>
+      </div>
+      <!-- lado direito: É para você (gráfico verde subindo) -->
+      <div class="layer after">
+        <div class="chart" aria-hidden="true"><i style="--h:10%;--d:0"></i><i style="--h:18%;--d:1"></i><i style="--h:28%;--d:2"></i><i style="--h:40%;--d:3"></i><i style="--h:50%;--d:4"></i><i style="--h:62%;--d:5"></i><i style="--h:70%;--d:6"></i><i style="--h:80%;--d:7"></i><i style="--h:86%;--d:8"></i><i style="--h:94%;--d:9"></i></div>
+        <!-- para usar foto: troque o svg abaixo por <img class="fig" src="empresario-satisfeito.png" alt=""> -->
+        <svg class="fig" viewBox="0 0 400 440" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+<defs><linearGradient id="sy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#363C50"/><stop offset="1" stop-color="#242838"/></linearGradient></defs>
+<g class="body"><path d="M72 440V322Q72 262 140 246L178 232H222L260 246Q328 262 328 322V440Z" fill="url(#sy)"/>
+<path d="M172 226L200 330L228 226L212 214H188Z" fill="#F4F1EA"/><path d="M193 250h14l5 14-4 6 9 66-17 22-17-22 9-66-4-6z" fill="#D4AF37"/>
+<path d="M172 226L146 250L160 292L148 300L192 400L200 336Z M228 226L254 250L240 292L252 300L208 400L200 336Z" fill="#454C63"/></g>
+<g class="tilt"><path d="M182 190h36v34q-18 22-36 0z" fill="#A9714E"/><ellipse cx="152" cy="146" rx="9" ry="14" fill="#B67C57"/><ellipse cx="248" cy="146" rx="9" ry="14" fill="#B67C57"/>
+<path d="M153 120Q153 78 200 78T247 120V152Q247 206 200 210Q153 206 153 152Z" fill="#C98F69"/>
+<path d="M147 134Q138 60 196 54Q262 48 254 134L246 132Q246 104 230 98Q196 108 168 98Q155 106 154 134Z" fill="#2A1E18"/>
+<path d="M170 122q12-9 24-2M207 120q12-7 24 2" fill="none" stroke="#2A1E18" stroke-width="5" stroke-linecap="round"/>
+<path d="M174 145q8-10 17 0M210 145q8-10 17 0" fill="none" stroke="#2A1E18" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M200 146l-5 18 8 2" fill="none" stroke="#A9714E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178 174q22 7 44 0q-3 23-22 23t-22-23z" fill="#fff" stroke="#7C4630" stroke-width="3" stroke-linejoin="round"/></g>
+<g class="pump"><path d="M300 300L350 254L330 176" fill="none" stroke="#454C63" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M332 184l-5-20" stroke="#F4F1EA" stroke-width="38"/><rect x="298" y="112" width="50" height="50" rx="17" fill="#C98F69"/><path d="M311 116v20M323 114v22M335 116v20" stroke="#A9714E" stroke-width="3" stroke-linecap="round"/><path d="M300 146h30" stroke="#B67C57" stroke-width="13" stroke-linecap="round"/></g>
+<path d="M92 320Q78 384 112 404H214" fill="none" stroke="#454C63" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="212" y="384" width="12" height="40" rx="4" fill="#F4F1EA"/><rect x="220" y="386" width="46" height="36" rx="17" fill="#C98F69"/>
+<rect x="0" y="418" width="400" height="22" fill="#171922"/><rect x="0" y="418" width="400" height="3" fill="#2FBF71" fill-opacity=".8"/>
+<path class="grow" pathLength="1" d="M26 226L64 176L92 196L134 40M104 58L134 38L148 72" fill="none" stroke="#2FBF71" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="sp" fill="#D4AF37"><path d="M270 52l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="M372 92l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M290 14l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g></svg>
+        <span class="lab r" data-i18n="x6">É para você</span>
+        <div class="col yes"><h3 data-i18n="q1h">É para você que:</h3><ul>
+<li data-i18n="q11">já vende e quer demanda mais previsível</li>
+<li data-i18n="q12">tem oferta validada e verba para testar</li>
+<li data-i18n="q13">aceita decidir por custo por oportunidade</li>
+<li data-i18n="q14">quer entender o porquê de cada escolha</li>
       </ul></div>
       </div>
       <div class="bar"><i aria-hidden="true">⇆</i></div>
@@ -179,23 +217,24 @@
 <section class="s ivory" id="ebook">
   <div class="wrap bf">
     <div class="side">
-      <div data-i18n="e0" class="eyebrow rv">E-book GRÁTIS</div>
+      <div class="rv"><span data-i18n="e0" class="ebtag">E-book GRÁTIS</span></div>
       <h2 data-i18n="e1" class="t rv">Sua Empresa <em>Fora da Bolha</em></h2>
       <p data-i18n="e2" class="rv">Me fala o que mais trava o seu negócio e receba seu e-book grátis. Descubra como conhecer melhor seus clientes, compreender seu mercado e planejar sua comunicação pode abrir novas oportunidades para o seu negócio.</p>
+      <figure class="ebcover rv"><div class="bk" id="ebCapa"><div class="ph"><span data-i18n="e15">Capa do e-book</span><b data-i18n="e16">Sua Empresa Fora da Bolha</b><small data-i18n="e17">A foto da capa entra aqui</small></div></div></figure>
     </div>
     <div class="panel rv" id="ebPanel">
       <div id="ebForm">
         <div class="two">
-          <div class="fld"><label for="fbNome" data-i18n="e4">Como posso te chamar?</label><input id="fbNome" type="text" autocomplete="name"></div>
-          <div class="fld"><label for="fbEmp" data-i18n="e5">Qual o nome da sua empresa?</label><input id="fbEmp" type="text" autocomplete="organization"></div>
+          <div class="fld"><label for="fbNome"><span data-i18n="e4">Como posso te chamar?</span> <span class="req" aria-hidden="true">*</span></label><input id="fbNome" type="text" aria-required="true" aria-describedby="ebErr" autocomplete="name"></div>
+          <div class="fld"><label for="fbEmp"><span data-i18n="e5">Qual o nome da sua empresa?</span> <span class="optl" data-i18n="e18">(opcional)</span></label><input id="fbEmp" type="text" autocomplete="organization"></div>
         </div>
-        <div class="fld"><label for="fbMail" data-i18n="e6">Informe o seu melhor e-mail:</label><input id="fbMail" type="email" autocomplete="email"></div>
-        <div class="fld"><label for="fbOferta" data-i18n="e7">O que sua empresa oferece e para quem?</label><textarea id="fbOferta"></textarea></div>
+        <div class="fld"><label for="fbMail"><span data-i18n="e6">Informe o seu melhor e-mail:</span> <span class="req" aria-hidden="true">*</span></label><input id="fbMail" type="email" inputmode="email" aria-required="true" aria-describedby="ebErr" autocomplete="email"></div>
+        <div class="fld"><label for="fbOferta"><span data-i18n="e7">O que sua empresa oferece e para quem?</span> <span class="optl" data-i18n="e18">(opcional)</span></label><textarea id="fbOferta"></textarea></div>
         <div class="glab" data-i18n="e8">Qual é seu principal desafio hoje?</div>
         <div class="opts" id="ebDes" role="group" aria-label="Qual é seu principal desafio hoje?"></div>
         <div class="glab" data-i18n="e9">Já investe em anúncios?</div>
         <div class="opts" id="ebAds" role="group" aria-label="Já investe em anúncios?"></div>
-        <div class="err" id="ebErr"></div>
+        <div class="err gold" id="ebErr" role="alert"></div>
         <div class="nx"><span></span><button data-i18n="e10" class="btn a" type="button" id="ebSend">Enviar respostas</button></div>
       </div>
       <div class="result" id="ebRes" aria-live="polite">
@@ -213,9 +252,10 @@
 <section class="s" id="briefing">
   <div class="wrap bf">
     <div class="side">
+      <div class="rv"><span class="wait" data-i18n="w1">↓ Aguardando texto do Lucas</span></div>
       <div data-i18n="t73" class="eyebrow rv">Briefing guiado</div>
       <h2 data-i18n="t74" class="t rv">Conte seu projeto em <em>três passos.</em></h2>
-      <p data-i18n="t75" class="rv">Responda em poucos minutos e receba uma sugestão de por onde começar. O resumo vai pronto para o Lucas, e você não precisa explicar tudo de novo.</p>
+      <p data-i18n="t75" class="rv">Responda em poucos minutos e receba uma sugestão de por onde começar. O resumo vai pronto para o Super Publicitário, e você não precisa explicar tudo de novo.</p>
       <ul>
         <li data-i18n="t76">Leva cerca de dois minutos</li>
         <li data-i18n="t77">Você vê o resumo antes de enviar</li>
@@ -266,7 +306,7 @@
       <div class="result" id="res" aria-live="polite">
         <div data-i18n="t95" class="stlab">Pronto</div>
         <h3 data-i18n="t96">Seu briefing</h3>
-        <div class="rec"><b id="recT"></b><p id="recP"></p><div data-i18n="t97" class="fine">Sugestão inicial. Escopo e prazo são definidos em conversa com o Lucas.</div></div>
+        <div class="rec"><b id="recT"></b><p id="recP"></p><div data-i18n="t97" class="fine">Sugestão inicial. Escopo e prazo são definidos em conversa com o Super Publicitário.</div></div>
         <div class="sum"><dl id="sumDl"></dl></div>
         <div class="acts">
           <button class="btn a" type="button" id="send"></button>
@@ -300,7 +340,7 @@
 </section>
 </main>
 
-<footer><div data-i18n="t112" class="wrap"><span>© Lucas Vieira · Publicidade, Branding &amp; Direção Criativa</span><span>Protótipo de proposta · não é o site oficial</span></div></footer>
+<footer><div data-i18n="t112" class="wrap"><span>© Super Publicitário · Publicidade, Branding &amp; Direção Criativa</span><span>Protótipo de proposta · não é o site oficial</span></div></footer>
 
 <!-- case expandido -->
 <div class="xp" id="xp" role="dialog" aria-modal="true" aria-labelledby="xpT" aria-hidden="true">
